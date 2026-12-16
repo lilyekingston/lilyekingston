@@ -12,8 +12,9 @@ I'm a knitter, so the pipelines track the yarn world: yarn and pattern data from
 - Pydantic validation with quarantine for bad records
 - Run logging, idempotent loads, and revision tracking for FRED data
 - Data quality checks (row counts, schema drift, null rates, freshness, revisions) with pytest coverage
+- Event-driven alerting: failed runs and failed checks become structured events with severity
 
-**Coming next:** event-driven triggering, the tool-calling agent with guardrails, GitHub Issues integration, CI/CD, and an eval suite of injected failures.
+**Coming next:** the tool-calling agent with guardrails, GitHub Issues integration, CI/CD, and an eval suite of injected failures.
 
 
 
