@@ -1,7 +1,7 @@
 ### Hi there 👋
 I'm interested in working in data + engineering. I love problem solving unprecedented challenges. Other fun things I like to do in my free time include knitting, drawing, sewing, and painting. I love creativity and the ability to blend the left and right side of my brain! 
 
-I'm currently working on an AI operations agent that watches data pipelines, figures out what went wrong when something breaks, and fixes it safely.
+I'm currently working on an side project for fun of an agent that watches data pipelines, figures out what went wrong when something breaks, and fixes it safely.
 
 I'm a knitter, so the pipelines track the yarn world: yarn and pattern data from the **Ravelry API** alongside textile industry price indexes from the **Federal Reserve's FRED API**, loaded into **Postgres**.
 
