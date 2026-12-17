@@ -13,8 +13,10 @@ I'm a knitter, so the pipelines track the yarn world: yarn and pattern data from
 - Run logging, idempotent loads, and revision tracking for FRED data
 - Data quality checks (row counts, schema drift, null rates, freshness, revisions) with pytest coverage
 - Event-driven alerting: failed runs and failed checks become structured events with severity
+- Chaos scenarios that inject 7 realistic failure types, all detected by the quality checks
+An LLM agent (Claude, tool calling) that investigates events with read-only tools, submits a structured diagnosis, and acts only through a YAML runbook enforced by deterministic guardrails, with human approval for risky actions and a full audit log
 
-**Coming next:** the tool-calling agent with guardrails, GitHub Issues integration, CI/CD, and an eval suite of injected failures.
+**Coming next:** GitHub Issues integration, CI/CD, and an eval suite of injected failures.
 
 
 
