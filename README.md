@@ -5,19 +5,6 @@ I'm currently working on an side project for fun of an agent that watches data p
 
 I'm a knitter, so the pipelines track the yarn world: yarn and pattern data from the **Ravelry API** alongside textile industry price indexes from the **Federal Reserve's FRED API**, loaded into **Postgres**.
 
-**The goal:** when a pipeline fails or the data looks off (an API rate limit, a missing field, a late or revised government data release), an LLM agent investigates using read-only tools, diagnoses the root cause, and responds by choosing from a YAML-defined runbook of approved actions, with human approval required for anything risky. Every decision is logged.
-
-**Built so far**
-- Python API clients with retries, and typed errors
-- Pydantic validation with quarantine for bad records
-- Run logging and revision tracking for FRED data
-- Data quality checks (row counts, schema drift, null rates, freshness, revisions) with pytest coverage
-- Event-driven alerting: failed runs and failed checks become structured events with a severity flag
-- Chaos scenarios that inject 7 realistic failure types, all detected by the quality checks
-An LLM agent (Claude, tool calling) that investigates events with read-only tools, submits a structured diagnosis, and acts only through a YAML runbook enforced by deterministic guardrails, with human approval for risky actions and a full audit log
-
-**Coming next:** GitHub Issues integration, CI/CD, and an eval suite of injected failures.
-
 
 
 📫 How to reach me:
